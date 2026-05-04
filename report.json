@@ -1,0 +1,142 @@
+[
+    {
+        "coin": "bitcoin",
+        "price_usd": 80089,
+        "status": "ok",
+        "http_status": 200,
+        "timestamp": "2026-05-04 22:17:28"
+    },
+    {
+        "coin": "ethereum",
+        "price_usd": 2355.97,
+        "status": "ok",
+        "http_status": 200,
+        "timestamp": "2026-05-04 22:17:28"
+    },
+    {
+        "coin": "uniswap",
+        "price_usd": 3.28,
+        "status": "ok",
+        "http_status": 200,
+        "timestamp": "2026-05-04 22:17:29"
+    },
+    {
+        "coin": "solana",
+        "price_usd": 84.3,
+        "status": "ok",
+        "http_status": 200,
+        "timestamp": "2026-05-04 22:17:28"
+    },
+    {
+        "coin": "BNB",
+        "price_usd": null,
+        "status": "error",
+        "error": "'BNB'",
+        "timestamp": "2026-05-04 22:17:29"
+    },
+    {
+        "coin": "dogecoin",
+        "price_usd": 0.110338,
+        "status": "ok",
+        "http_status": 200,
+        "timestamp": "2026-05-04 22:17:28"
+    },
+    {
+        "coin": "cardano",
+        "price_usd": 0.250634,
+        "status": "ok",
+        "http_status": 200,
+        "timestamp": "2026-05-04 22:17:28"
+    },
+    {
+        "coin": "chainlink",
+        "price_usd": 9.38,
+        "status": "ok",
+        "http_status": 200,
+        "timestamp": "2026-05-04 22:17:29"
+    },
+    {
+        "coin": "aster",
+        "price_usd": 4.114e-05,
+        "status": "ok",
+        "http_status": 200,
+        "timestamp": "2026-05-04 22:17:29"
+    },
+    {
+        "coin": "pepe",
+        "price_usd": 4.02e-06,
+        "status": "ok",
+        "http_status": 200,
+        "timestamp": "2026-05-04 22:17:29"
+    },
+    {
+        "coin": "aave",
+        "price_usd": 92.51,
+        "status": "ok",
+        "http_status": 200,
+        "timestamp": "2026-05-04 22:17:29"
+    },
+    {
+        "coin": "ondo",
+        "price_usd": null,
+        "status": "error",
+        "error": "'ondo'",
+        "timestamp": "2026-05-04 22:17:29"
+    },
+    {
+        "coin": "worldcoin",
+        "price_usd": 0.0026008,
+        "status": "ok",
+        "http_status": 200,
+        "timestamp": "2026-05-04 22:17:29"
+    },
+    {
+        "coin": "arbitrum",
+        "price_usd": 0.115958,
+        "status": "ok",
+        "http_status": 200,
+        "timestamp": "2026-05-04 22:17:29"
+    },
+    {
+        "coin": "cosmos",
+        "price_usd": 1.88,
+        "status": "ok",
+        "http_status": 200,
+        "timestamp": "2026-05-04 22:17:29"
+    },
+    {
+        "coin": "render",
+        "price_usd": null,
+        "status": "error",
+        "error": "'render'",
+        "timestamp": "2026-05-04 22:17:29"
+    },
+    {
+        "coin": "aptos",
+        "price_usd": 0.975637,
+        "status": "ok",
+        "http_status": 200,
+        "timestamp": "2026-05-04 22:17:29"
+    },
+    {
+        "coin": "raydium",
+        "price_usd": 0.782263,
+        "status": "ok",
+        "http_status": 200,
+        "timestamp": "2026-05-04 22:17:29"
+    },
+    {
+        "coin": "pendle",
+        "price_usd": 1.89,
+        "status": "ok",
+        "http_status": 200,
+        "timestamp": "2026-05-04 22:17:29"
+    },
+    {
+        "coin": "celestia",
+        "price_usd": 0.351842,
+        "status": "ok",
+        "http_status": 200,
+        "timestamp": "2026-05-04 22:17:29"
+    }
+]
